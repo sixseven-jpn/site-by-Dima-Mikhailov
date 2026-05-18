@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Домашнее задание №10</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+      font-weight: bold;
+    }
+
+    /* FEATURES */
+
+    .features {
+      background: #fff6b3;
+    }
+
+    .features-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 20px;
+      padding: 35px 25px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .feature-card i {
+      font-size: 50px;
+      margin-bottom: 20px;
+      color: #ff0066;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    /* TEAM */
+
+    .team {
+      background: white;
+    }
+
+    .team-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .team-card {
+      background: #f7f7f7;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .team-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 5px solid #ffcc00;
+    }
+
+    .team-card h3 {
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .position {
+      color: #ff0066;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    /* REVIEWS */
+
+    .reviews {
+      background: #111;
+      color: white;
+    }
+
+    .reviews .section-title {
+      color: white;
+    }
+
+    .reviews-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .review-card {
+      background: #1f1f1f;
+      padding: 30px;
+      border-radius: 20px;
+      border: 2px solid #ffcc00;
+    }
+
+    .review-text {
+      margin-bottom: 25px;
+      color: #ddd;
+    }
+
+    .review-user {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .review-user img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .review-user h4 {
+      margin-bottom: 3px;
+    }
+
+    .review-user p {
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FEATURES -->
+
+  <section class="features">
+    <div class="container">
+
+      <h2 class="section-title">Почему выбирают нас?</h2>
+
+      <div class="features-wrapper">
+
+        <div class="feature-card">
+          <i class="fa-solid fa-lock"></i>
+          <h3>Безопасность</h3>
+          <p>
+            Мы используем современные технологии защиты
+            данных и надежные серверы.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Высокая скорость</h3>
+          <p>
+            Наш сайт работает быстро и стабильно
+            благодаря оптимизированному коду.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>Адаптивность</h3>
+          <p>
+            Страница отлично выглядит на телефонах,
+            планшетах и компьютерах.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+
+  <section class="team">
+    <div class="container">
+
+      <h2 class="section-title">Наша команда</h2>
+
+      <div class="team-wrapper">
+
+        <div class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Алексей"
+          />
+
+          <h3>Алексей</h3>
+          <div class="position">Frontend Developer</div>
+
+          <p>
+            Отвечает за создание современного и удобного
+            интерфейса сайта.
+          </p>
+        </div>
+
+        <div class="team-card">
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="Мария"
+          />
+
+          <h3>Мария</h3>
+          <div class="position">UI/UX Designer</div>
+
+          <p>
+            Разрабатывает красивый дизайн и улучшает
+            пользовательский опыт.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+
+  <section class="reviews">
+    <div class="container">
+
+      <h2 class="section-title">Отзывы клиентов</h2>
+
+      <div class="reviews-wrapper">
+
+        <div class="review-card">
+          <p class="review-text">
+            “Очень удобный и красивый сайт. Всё работает
+            быстро и без ошибок. Рекомендую!”
+          </p>
+
+          <div class="review-user">
+            <img
+              src="https://randomuser.me/api/portraits/men/51.jpg"
+              alt="Иван"
+            />
+
+            <div>
+              <h4>Иван</h4>
+              <p>Клиент</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-text">
+            “Понравился современный дизайн и адаптация
+            под мобильные устройства.”
+          </p>
+
+          <div class="review-user">
+            <img
+              src="https://randomuser.me/api/portraits/women/68.jpg"
+              alt="Анна"
+            />
+
+            <div>
+              <h4>Анна</h4>
+              <p>Пользователь</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>© 2026 Мой учебный сайт</p>
+  </footer>
+
+</body>
+</html>
